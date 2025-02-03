@@ -1,6 +1,5 @@
 import requests
 import streamlit as st
-import datetime
 
 url1 = 'http://127.0.0.1:8000/new_appointment_local'
 
@@ -19,7 +18,7 @@ def execute_post(cedula, nombres, apellidos, edad, fecha, hora):
         "apellidos" : apellidos,
         "edad" : edad,
         "fecha" : fecha.strftime("%Y-%m-%d"),
-        "hora" : hora.strftime("%H-%m")
+        "hora" : hora.strftime("%H::%m")
     }
     
     res = post_appointment(json_object)

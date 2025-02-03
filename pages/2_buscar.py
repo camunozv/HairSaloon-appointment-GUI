@@ -19,4 +19,4 @@ def execute_get(date:str):
 with st.form("Form de busqueda", clear_on_submit=True)    :
     st.write('# Busque sus citas aqui')
     fecha = st.date_input("Fecha")
-    buscar_button = st.form_submit_button('Buscar', on_click=execute_get(fecha.strftime("%Y-%m-%d")))
+    buscar_button = st.form_submit_button('Buscar', on_click=lambda: execute_get(fecha.strftime("%Y-%m-%d")))
