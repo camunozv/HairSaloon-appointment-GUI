@@ -2,7 +2,8 @@ import requests
 import streamlit as st
 from datetime import date, time, timedelta
 
-url1 = 'http://127.0.0.1:8000/new_appointment_local'
+#url1 = 'http://127.0.0.1:8000/new_appointment_local'
+url1 = 'http://127.0.0.1:8000/new_appointments'
 
 # Hora de inicio y fin de agendamientos
 min_time = time(8, 0)
